@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Ticket</title>
+</head>
+<body>
+    <h2>Book Ticket for {{ bus.name }}</h2>
+    <p><strong>Route:</strong> {{ bus.from }} → {{ bus.to }}</p>
+    <p><strong>Time:</strong> {{ bus.time }}</p>
+    <p><strong>Cost:</strong> ₹{{ bus.cost }}</p>
+
+    <form method="POST">
+        <label>Your Name:</label><br>
+        <input name="name" required><br><br>
+
+        <label>Date of Travel:</label><br>
+        <input type="date" name="date" required><br><br>
+
+        <button type="submit">Confirm Booking</button>
+    </form>
+</body>
+</html>
